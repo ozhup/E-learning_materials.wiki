@@ -1,1 +1,0 @@
-Welcome to my e-learning portfolio! With a passion for education and design, I specialize in creating immersive, gamified learning experiences that drive engagement and knowledge retention. My work includes interactive tutorials, step-by-step guides, e-learning modules, and simulations, all designed to cater to diverse learning styles.
