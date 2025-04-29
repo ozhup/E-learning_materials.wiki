@@ -1,6 +1,11 @@
 
 On this page, you may find an example of educational content accompanied by practical tasks.
 
+**Project**: Circuit Design Software
+
+**Goals**: To translate complex technical concepts into an engaging educational journey.
+You can explore the following sections of the guide: title page, conceptual information, practical instructions, reference materials, and the gamification section.
+
 ![EL_1](https://github.com/ozhup/Documentation_writing_samples/assets/140613069/662f663a-ee81-488b-8e6f-f9cc192b1095)
 
 ![EL_2](https://github.com/ozhup/Documentation_writing_samples/assets/140613069/959ddff1-1e61-4284-9361-4c3846726d98)
