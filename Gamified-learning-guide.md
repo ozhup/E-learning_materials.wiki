@@ -9,7 +9,7 @@ You can explore the following sections of the guide: title page, conceptual info
 
 ![EL_1](https://github.com/ozhup/Documentation_writing_samples/assets/140613069/662f663a-ee81-488b-8e6f-f9cc192b1095)
 
-![EL_2](https://github.com/ozhup/Documentation_writing_samples/assets/140613069/959ddff1-1e61-4284-9361-4c3846726d98)
+![sl2](https://github.com/user-attachments/assets/4987fec8-f662-48a4-832c-847f314d65fb)
 
 ![EL_3](https://github.com/ozhup/Documentation_writing_samples/assets/140613069/8abbad69-e589-4d97-a306-5bb39eeeefa2)
 
