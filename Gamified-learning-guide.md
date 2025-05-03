@@ -13,4 +13,5 @@ You can explore the following sections of the guide: title page, conceptual info
 
 ![sl3](https://github.com/user-attachments/assets/8468decf-f66d-45fa-8431-4f5186603c2c)
 
-![EL_4](https://github.com/ozhup/Documentation_writing_samples/assets/140613069/03b16901-3e2f-4106-bcc6-340f849869e1)
+![sl4](https://github.com/user-attachments/assets/ff50bcce-7a1f-4e3f-9729-48bb71138dd2)
+
