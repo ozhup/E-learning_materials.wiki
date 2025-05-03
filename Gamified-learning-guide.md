@@ -7,7 +7,7 @@ On this page, you may find an example of educational content accompanied by prac
 
 You can explore the following sections of the guide: title page, conceptual information, practical instructions, reference materials, and the gamification section.
 
-![EL_1](https://github.com/ozhup/Documentation_writing_samples/assets/140613069/662f663a-ee81-488b-8e6f-f9cc192b1095)
+![sl1](https://github.com/user-attachments/assets/6229baf2-1c4c-4ed9-acf8-7abd9a49a252)
 
 ![sl2](https://github.com/user-attachments/assets/4987fec8-f662-48a4-832c-847f314d65fb)
 
